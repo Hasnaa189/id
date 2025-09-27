@@ -1,0 +1,122 @@
+ /* body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      
+      direction: ltr;
+    }
+
+    .container .header{
+        background-color: #3a73c2;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .container .header img{
+        position: absolute;
+      border-radius: 50%;
+      top: 10px;
+      left: 10px;
+      width: 40px;
+      height: 40px;
+    } */
+
+
+    /* قاعدة مفيدة */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;     /* طول الصفحة كله */
+  margin: 0;        /* تشيلي أي هوامش افتراضية */
+  padding: 0;
+}
+
+
+/* خلي الصفحة بالاتجاه الصحيح للعربي */
+body { direction: ltr; font-family: Arial, sans-serif; }
+
+/* الهيدر */
+.header {
+  display: flex;
+  flex-direction: row-reverse;  /* يخلي العناصر تظهر: الصورة على اليمين ثم النص على اليسار */
+  align-items: center;         /* يوسّطهم رأسياً */
+  gap: 10px;                   /* المسافة الصغيرة بين الصورة والنص */
+  padding: 12px 14px;
+  background: #3a73c2;         /* اختياري: خلفية بيضاء */
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+/* ضبط صورة الشعار/اللوجو */
+.header img {
+  width: 48px;                 /* حجم الشعار — غيري لو تحبي أكبر/أصغر */
+  height: 48px;
+  object-fit: cover;           /* لقص الصورة بدون تشويه */
+  border-radius: 50%;          /* زوايا دائرية بسيطة — لو عايزة دائرية: 50% */
+  flex-shrink: 0;              /* تمنع الصورة من التصغير لو المساحة صغيرة */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* نص الهيدر */
+.header h4 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: white;
+  margin: 0;
+}
+
+/* تحسين على شاشات صغيرة */
+@media (max-width: 380px) {
+  .header img { width: 40px; height: 40px; }
+  .header h4 { font-size: 13px; }
+  .header { padding: 10px; gap: 8px; }
+}
+
+.container{
+    height: 100%;
+}
+
+.container .body {
+    background-color: #4a90e2;
+    color: white;
+    padding: 20px;
+     min-height: 100vh;   
+}
+.container .body .image{
+    display: flex;
+    flex-direction: column;
+}
+.container .body .contant{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 10px;
+}
+.body .contant img{
+   width: 80px;
+      height: 80px;
+      /* border-radius: 10px; */
+      object-fit: cover;
+      margin: 10px 0;
+      direction: ltr;
+}
+
+.counter{
+    margin-top: 90px;
+    margin-bottom: 10px;
+}
+.hh h1{
+    padding-bottom: 10px;
+}
+.hh h5{
+    padding-bottom: 10px;
+}
+
+.date-time{
+    display: flex;
+  flex-direction: column;  /* يخليهم تحت بعض */
+  align-items: center;     /* يوسطنهم أفقياً */
+  justify-content: center; /* يوسطنهم رأسياً */
+  font-size: 28px;         /* تكبير الخط */
+  gap: 15px;        
+
+}
